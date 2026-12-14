@@ -1,0 +1,5 @@
+# Unreal Engine generated build artifacts
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/

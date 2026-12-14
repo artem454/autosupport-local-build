@@ -1,0 +1,27 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"SemVersion": "0.1.0",
+	"FriendlyName": "Auto Supports",
+	"Description": "Concrete supports down to the ground under the railway tracks, foundations, ramps and walkways you build; aimed at the ground they come up 3 m, so nothing lies on the terrain and no anchor is needed.",
+	"Category": "Modding",
+	"CreatedBy": "Artem",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "AutoSupports",
+			"Type": "Runtime",
+			"LoadingPhase": "PostDefault"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "SML",
+			"Enabled": true,
+			"SemVersion": "^3.12.0"
+		}
+	]
+}

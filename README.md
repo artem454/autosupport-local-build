@@ -1,6 +1,6 @@
 # AutoSupports 0.1.0 (local build backup)
 
-This private repository stores an unchanged ZIP backup of the locally installed Satisfactory mod found in `FactoryGame/Mods/AutoSupports`.
+This repository stores the AutoSupports 0.1.0 C++ source code and an unchanged ZIP backup release of the locally installed Satisfactory mod found in `FactoryGame/Mods/AutoSupports`.
 
 ## Identified metadata
 
@@ -11,6 +11,17 @@ This private repository stores an unchanged ZIP backup of the locally installed 
 - Required SML version: `^3.12.0`
 - Platform binaries included: Steam and Epic Games Store, Windows x64
 - Archive: `AutoSupports-0.1.0-windows.zip`
+
+## Source code
+
+The C++ source is in `Mods/AutoSupports`:
+
+- `AutoSupports.uplugin` — plugin metadata and SML dependency.
+- `Source/AutoSupports` — module rules, public headers, and implementation files.
+
+The project targets C++20 and Satisfactory Mod Loader `^3.12.0`. To build it, place `Mods/AutoSupports` in a compatible SatisfactoryModLoader project and use its configured Unreal Engine toolchain.
+
+Generated `Binaries`, `Intermediate`, `Saved`, and `DerivedDataCache` directories are intentionally excluded from version control.
 
 ## Important distinction
 
